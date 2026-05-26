@@ -1,0 +1,10 @@
+package com.carlos.kira_marketplace_backend.exception;
+
+import org.springframework.http.HttpStatus;
+
+public class ResourceNotFoundException extends BusinessException {
+
+    public ResourceNotFoundException(String message) {
+        super(HttpStatus.NOT_FOUND, message);
+    }
+}
